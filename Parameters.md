@@ -2,10 +2,10 @@
 The performance of icpslam can be manipulated by means of the parameters described in this file.
 For an example on how to set them up, check the [provided launch file](https://github.com/YoshuaNava/icpslam/blob/master/launch/icpslam.launch)
 
-### Debug
+#### Debug
 - verbosity_level
 
-### Coordinate frames
+#### Coordinate frames
 - world_frame
 - map_frame
 - odom_frame
@@ -14,7 +14,7 @@ For an example on how to set them up, check the [provided launch file](https://g
 - publish_map_transform
 
 
-### SLAM
+#### SLAM
 - num_clouds_skip
 - voxel_leaf_size
 - keyframes_window
@@ -22,7 +22,7 @@ For an example on how to set them up, check the [provided launch file](https://g
 - optimization_backend
 
 
-### ROS Odometry/Path topics
+#### ROS Odometry/Path topics
 - robot_odom_topic
 - icp_odom_topic
 - robot_odom_path_topic
@@ -31,7 +31,7 @@ For an example on how to set them up, check the [provided launch file](https://g
 - refined_path_topic
 
 
-### Point clouds
+#### Point clouds
 - laser_cloud_topic
 - prev_cloud_topic
 - aligned_cloud_topic
@@ -40,11 +40,12 @@ For an example on how to set them up, check the [provided launch file](https://g
 - nn_cloud_topic
 
 
-## Pose graph Markers
+#### Pose graph Markers
 - graph_edges_topic
 - graph_vertices_topic
 - graph_keyframes_topic
 
+---
 
 ## Gazebo reference frame publisher
 - parent_frame
