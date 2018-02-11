@@ -44,3 +44,10 @@ For an example on how to set them up, check the [provided launch file](https://g
 - graph_edges_topic
 - graph_vertices_topic
 - graph_keyframes_topic
+
+
+## Gazebo reference frame publisher
+- parent_frame
+- child_frame
+- robot_frame
+- robot_name
